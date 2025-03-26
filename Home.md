@@ -1,8 +1,9 @@
 # Project Resonator Wiki
----
 
+---
 # -->> Disclaimer!!! <<--
 **This wiki is still in very early development!** Many of the pages do not yet exist or are actively being worked on. Expect missing content and placeholders while the documentation is being built.
+---
 
 ## Welcome to Project Resonator  
 **An Open-Source IEM Design Initiative**  
