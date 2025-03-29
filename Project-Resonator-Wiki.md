@@ -9,26 +9,26 @@ This wiki will serves as a comprehensive guide for building your own custom in-e
 
 ## 📖 Getting Started  
 If you're new to the project, start with these:
-- [Project Goals & Philosophy](#) – Understanding the purpose of Project Resonator.  
+- [Project Goals & Philosophy | WIP](#) – Understanding the purpose of Project Resonator.  
 - [Required Tools & Software](https://github.com/DriftingOtter/Project-Resonator/wiki/Tools-&-Software) – Software and equipment needed for this project.  
 
 ## 🔧 Design & Engineering  
 Learn about the different aspects of designing an IEM:
-- [Driver Selection](#) – Choosing balanced armatures and dynamic drivers.  
-- [Crossover Design](#) – Understanding passive crossovers and frequency division.  
-- [Component Picking](#) – Selecting resistors, capacitors, and wiring.  
-- [PCB Design](#) – How to take your crossover circuit and build it into a proper PCB via KiCad that can be manufactured.
-- [Shell Design](#) – Creating an ergonomic and acoustic-friendly shell.  
-- [Shell Material & Manufacturing](#) – Resin casting, 3D printing, and other methods.  
+- [Driver Selection | WIP](#) – Choosing balanced armatures and dynamic drivers.  
+- [Crossover Design | WIP](#) – Understanding passive crossovers and frequency division.  
+- [Component Picking | WIP](#) – Selecting resistors, capacitors, and wiring.  
+- [PCB Design | WIP ](#) – How to take your crossover circuit and build it into a proper PCB via KiCad that can be manufactured.
+- [Shell Design | WIP](#) – Creating an ergonomic and acoustic-friendly shell.  
+- [Shell Material & Manufacturing | WIP](#) – Resin casting, 3D printing, and other methods.  
 
 ## 🎛 Tuning & Measurements  
 Optimize your IEMs for the best sound signature:
-- [Tuning with VituixCAD](#) – Simulating crossover behavior.  
-- [Frequency Response & Impedance](#) – Measuring and analyzing sound output.  
-- [Fine-tuning Your IEM](#) – Adjustments for different sound profiles.  
+- [Tuning with VituixCAD | WIP](#) – Simulating crossover behavior.  
+- [Frequency Response & Impedance | WIP](#) – Measuring and analyzing sound output.  
+- [Fine-tuning Your IEM | WIP](#) – Adjustments for different sound profiles.  
 
 ## 🤝 Community & Contributions  
-- [How to Contribute](#) – Share improvements or modifications.  
-- [Project Licensing & Usage](#) – Understanding the open-source nature of the project.  
-- [FAQ & Troubleshooting](#) – Common questions and solutions.  
+- [How to Contribute | WIP](#) – Share improvements or modifications.  
+- [Project Licensing & Usage | WIP](#) – Understanding the open-source nature of the project.  
+- [FAQ & Troubleshooting | WIP](#) – Common questions and solutions.  
 
