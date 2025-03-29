@@ -10,7 +10,7 @@ This wiki will serves as a comprehensive guide for building your own custom in-e
 ## 📖 Getting Started  
 If you're new to the project, start with these:
 - [Project Goals & Philosophy](#) – Understanding the purpose of Project Resonator.  
-- [Required Tools & Software](./Tools-&-Software.md) – Software and equipment needed for this project.  
+- [Required Tools & Software](https://github.com/DriftingOtter/Project-Resonator/wiki/Tools-&-Software) – Software and equipment needed for this project.  
 
 ## 🔧 Design & Engineering  
 Learn about the different aspects of designing an IEM:
