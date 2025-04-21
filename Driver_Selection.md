@@ -17,9 +17,9 @@ Currently, in the IEMs sphere, the most common types of drivers are:
 1. Dynamic Drivers (DD)
 2. Balenced Armature (BA)
 3. Electrostatic Drivers (EST)
-4. Plannar Drivers (PLNR)
+4. Plannar Drivers (PD)
 
-5. Piazoeletric Drivers (PST)
+5. Piazoeletric Drivers (PED)
 
 Each one of these drivers have their own benefits and drawbacks when used to creat IEMs, but certain drivers areoften better for specific applications than others.
 
@@ -100,7 +100,7 @@ Thus, they are primarely used for only producing the mids within an IEMs, though
 
 Additionally, due to their low distortion and fast response, are similar to Piezo-electric drivers in that sense that if an unbiased, and fast transient sound is your goal, it can looked into with a hybrid setup to fully support its fall-off points. Lastly, it's important to consider their sheer size. As the drivers are often much larger than something like balanced armature or electrostatic drivers, they often require a larger physical footprint that may be a bottleneck if that is a major goal for your IEM.
 
-### Piezo-Electric Drivers
+### Piezo-Electric Drivers (PED)
 
 Piezoelectric drivers are the most different from the bunch we have discussed till now. They are often considered 'specialists' as long as drivers are considered.
 

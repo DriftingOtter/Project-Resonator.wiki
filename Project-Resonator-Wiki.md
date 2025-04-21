@@ -14,7 +14,7 @@ If you're new to the project, start with these:
 
 ## 🔧 Design & Engineering  
 Learn about the different aspects of designing an IEM:
-- [Driver Selection | WIP](#) – Choosing balanced armatures and dynamic drivers.  
+- [Driver Selection](https://github.com/DriftingOtter/Project-Resonator/wiki/Driver_Selection) – Choosing balanced armatures and dynamic drivers.  
 - [Crossover Design | WIP](#) – Understanding passive crossovers and frequency division.  
 - [Component Picking | WIP](#) – Selecting resistors, capacitors, and wiring.  
 - [PCB Design | WIP ](#) – How to take your crossover circuit and build it into a proper PCB via KiCad that can be manufactured.
