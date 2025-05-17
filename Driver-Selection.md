@@ -21,7 +21,30 @@ Currently, in the IEMs sphere, the most common types of drivers are:
 
 5. Piazoeletric Drivers (PED)
 
-Each one of these drivers have their own benefits and drawbacks when used to creat IEMs, but certain drivers areoften better for specific applications than others.
+Each one of these drivers have their own benefits and drawbacks when used to creat IEMs, but certain drivers are often better for specific applications than others.
+
+## How To Pick Driver Configurations (Context)
+
+As you will see in this section, many of the drivers mentioned (DD, Planar) are often good enough on their own, but others like BA and Electrostatic often require additional drivers—either of the same type or a different variety—to faithfully produce the full human hearing range. This forces us to choose certain variations and combinations of drivers that can complement each other to counteract the shortcomings of others.
+
+When deciding what drivers you are going to use, remember to keep in mind that "more is not often better." You may have already seen this come up in your own research, but many IEM manufacturers choose to cram large quantities of drivers (often BAs) into their IEMs, and still fall short in terms of producing a sound that is palatable to the ear. This is because of a fundamental concept: range vs. loudness level.
+
+Sonic range is a major factor in how well your IEMs can reproduce sound. If you only cover a portion of the sound spectrum, it can cause parts of your audio to go "missing," as the drivers cannot comfortably produce those frequencies due to their physical limitations. This is why, when creating a configuration for your drivers, try your best to include enough drivers to cover the full range of frequencies that will be output by your device—but don’t go overboard trying to cover everything.
+
+Currently, drivers often struggle to reproduce frequencies lower than ~10 Hz and higher than ~18 kHz. This is usually not a concern, as most people cannot regularly discern those frequencies in practical applications like music listening—there’s usually too much going on to notice something that low or that high. Though, with critical listening and benchmarking, it is possible. The idea is to choose the right amount of Woofers (Regular or Sub), Full-Range, and High-Frequency drivers, so each one only produces the portion of sound it's best capable of producing.
+
+### How Do I Know What Drivers Are Good for Which Scenario?
+
+When deciding on which driver to use for a portion of the frequency spectrum, you can often look up something called a frequency response. These are typically graphs that have frequency on the x-axis and loudness level (dB) on the y-axis. This allows you to see how loudly a driver can reproduce a given frequency. Based on this data, you can determine which portion of the frequency spectrum you want to assign to a specific driver.
+
+You can usually find these by searching something like:
+"{Driver Name} Frequency Response Measurements" or "{Driver Name} .frd measurements".
+
+As you’ve already seen, I mentioned something called .frd files. These files contain the actual frequency response measurements from a measurement rig (we use a 711 coupler for our project files). They can be imported into a crossover simulator like Vituix to gain a better understanding of how a driver performs in a given environment and alongside other drivers, and how it affects the overall sound.
+
+Additionally, these measurements often come with a .zma file. These are the impedance response files, showing how "hard" it is to operate a driver at certain frequencies. You’ll commonly see subwoofer drivers exponentially spike in impedance as they approach midrange or higher frequencies. This happens because higher frequencies require the driver to move back and forth very quickly, while these drivers are designed for slower oscillating frequencies. As a result, they struggle to move fast enough, causing interference between the mechanical energy (the physical membrane trying to move) and the electrical energy (asking it to move). This loss in energy transfer is essentially the AC current's version of resistance—similar to what you see in DC circuits, for those familiar with electrical physics.
+
+In the next section you will learn about crossover design(s) that will better give you context into how to create a configuration of drivers that best suites your purposes.
 
 ### Dynamic Drivers (DD)
 
