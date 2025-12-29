@@ -33,11 +33,6 @@ Once the base is defined, we layer additional profiles on top of it to define th
 
 ![Shell Design Nozzle Tip Sketch](https://raw.githubusercontent.com/DriftingOtter/Project-Resonator/refs/heads/main/wiki_assets/Screenshot%202025-12-28%20at%2010.48.18%E2%80%AFPM.png)
 
-
-The complete 2D layout showing the base contour, the nozzle base, the nozzle middle, and the nozzle tip. :
-
-![Shell Design Sketch Profiles](local_assets/Screenshot%202025-12-28%20at%2010.48.57%E2%80%AFPM.png)
-
 ## Phase 2: The Rails (3D Sketching)
 
 Now we need to connect these flat 2D profiles in 3D space to create the "skeleton" of our shell. We call these lines **Rails**. We draw fitted splines that run from the points on our base contour up to the corresponding points on the nozzle. This defines how the walls of the shell will curve up from your ear to the tip.
