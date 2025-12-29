@@ -32,7 +32,7 @@ With the board shape defined, the next task is to fit the components inside the 
 
 Try to place components that are connected in the schematic physically next to each other on the board. Shorter distances mean less resistance and less chance for interference to be picked up by the track. If you plan to route traces on the back of the board to save space, remember to leave small gaps between components to fit **Vias** (the holes that connect the top and bottom layers).
 
-![Project Resonator Crossover Placement](local_assets/Screenshot%202025-12-28%20at%208.13.31%E2%80%AFPM.png)
+![Project Resonator Crossover Placement](https://raw.githubusercontent.com/DriftingOtter/Project-Resonator/refs/heads/main/wiki_assets/Screenshot%202025-12-28%20at%208.13.31%E2%80%AFPM.png)
 
 ## Signal Routing
 
@@ -42,7 +42,7 @@ A good baseline width for these signal traces is **0.25mm**. This is a safe midd
 
 When drawing these paths, avoid sharp 90-degree corners. Instead, use two 45-degree turns to make a corner. While modern manufacturing can handle 90-degree turns without creating "acid traps," the 45-degree standard is structurally more robust and professional.
 
-![Project Resonator Crossover Routing Top](local_assets/Screenshot%202025-12-28%20at%208.13.47%E2%80%AFPM.png)
+![Project Resonator Crossover Routing Top](https://raw.githubusercontent.com/DriftingOtter/Project-Resonator/refs/heads/main/wiki_assets/Screenshot%202025-12-28%20at%208.13.47%E2%80%AFPM.png)
 
 ## Ground Routing
 
@@ -50,8 +50,10 @@ For the return path (Ground), the top layer is often too crowded to route everyt
 
 This allows you to route the ground traces underneath your other components without collisions. You can see this in the image below, where the blue traces on the back layer eventually meet up at the large Global Ground pad (the pad with the "plus" shape of vias).
 
-![Project Resonator Crossover Routing Bottom](local_assets/Screenshot%202025-12-28%20at%208.13.53%E2%80%AFPM.png)
+![Project Resonator Crossover Routing Bottom](https://raw.githubusercontent.com/DriftingOtter/Project-Resonator/refs/heads/main/wiki_assets/Screenshot%202025-12-28%20at%208.13.53%E2%80%AFPM.png)
+This is what the final routing looks like:
 
+![Project Resonator Crossover Routing Top and Bottom](https://raw.githubusercontent.com/DriftingOtter/Project-Resonator/refs/heads/main/wiki_assets/Screenshot%202025-12-28%20at%208.13.20%E2%80%AFPM.png)
 ## The Copper Pour (Ground Plane)
 
 To finish the design, we use a **Copper Pour** (Filled Zone). This floods any unused space on the board with copper and connects it to the GND network. This effectively turns your ground routing into a giant, low-resistance shield that protects your signal from interference.
@@ -60,17 +62,17 @@ When connecting small component pads to this large copper plane, soldering can b
 
 In KiCad's **Zone Manager**, you should verify your settings for these reliefs. A **Relief Gap** (the air gap between the pad and the copper) of **0.25mm to 0.3mm** is standard to prevent solder bridging. The **Spoke Width** should be around **0.25mm to 0.4mm**—thick enough to carry current, but thin enough to limit heat transfer during soldering.
 
-![Project Resonator Zone Manager](local_assets/Screenshot%202025-12-28%20at%208.14.25%E2%80%AFPM.png)
+![Project Resonator Zone Manager](https://raw.githubusercontent.com/DriftingOtter/Project-Resonator/refs/heads/main/wiki_assets/Screenshot%202025-12-28%20at%208.14.25%E2%80%AFPM.png)
 
 ## Visual Verification
 
 Before exporting, press `Alt+3` to open the **3D Viewer**. This allows you to inspect the board for errors like components hanging off the edge, blocked input pads, or misplaced vias.
 
 **Front Side (Components & Signal):**
-![Project Resonator 3D Front](local_assets/Screenshot%202025-12-28%20at%208.15.31%E2%80%AFPM.png)
-
+![Project Resonator 3D Front](https://raw.githubusercontent.com/DriftingOtter/Project-Resonator/refs/heads/main/wiki_assets/Screenshot%202025-12-28%20at%208.15.31%E2%80%AFPM.png)
+![Project Resonator 3D Side](https://raw.githubusercontent.com/DriftingOtter/Project-Resonator/refs/heads/main/wiki_assets/Screenshot%202025-12-28%20at%208.14.55%E2%80%AFPM.png)
 **Back Side (Ground):**
-![Project Resonator 3D Back](local_assets/Screenshot%202025-12-28%20at%208.15.25%E2%80%AFPM.png)
+![Project Resonator 3D Back](https://raw.githubusercontent.com/DriftingOtter/Project-Resonator/refs/heads/main/wiki_assets/Screenshot%202025-12-28%20at%208.15.25%E2%80%AFPM.png)
 
 ## Manufacturing (Gerber Files)
 
@@ -78,7 +80,7 @@ We send **Gerber Files** to the manufacturer. These tell the machines where to p
 
 To generate them, go to `File > Plot` and select the necessary layers (F.Cu, B.Cu, Masks, Silkscreens, and Edge.Cuts). **Crucially, you must also click "Generate Drill Files,"** or the manufacturer won't know where to drill your vias. Zip all the generated files into a single folder to upload to your manufacturer of choice (like JLCPCB or PCBWay).
 
-![Project Resonator Plot Settings](local_assets/Screenshot%202025-12-28%20at%208.16.02%E2%80%AFPM.png)
+![Project Resonator Plot Settings](https://raw.githubusercontent.com/DriftingOtter/Project-Resonator/refs/heads/main/wiki_assets/Screenshot%202025-12-28%20at%208.16.02%E2%80%AFPM.png)
 
 ## Citations & Further Viewing
 
