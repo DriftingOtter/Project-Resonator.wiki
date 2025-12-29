@@ -4,7 +4,7 @@
 
 This section bridges the gap between a digital design and a physical product. While the *Shell Design* guide covered the geometry, this guide covers the **physics and logistics** of making it real.
 
-Whether you are building a single unique pair for yourself or planning a small "boutique" run of 50 units for sale, the manufacturing choices you make—material, production method, and finish—will define the final quality and cost of your IEM.
+Whether you are building a single unique pair for yourself or planning a small "boutique" run of 50 units for sale, the manufacturing choices you make (material, production method, and finish) will define the final quality and cost of your IEM.
 
 ## Material Selection: Beyond Basic Resin
 

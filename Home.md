@@ -21,7 +21,7 @@ Learn about the different aspects of designing an IEM from start to finish.
 - [Component Picking](https://github.com/DriftingOtter/Project-Resonator/wiki/Component-Picking) – Selecting specific resistors, capacitors, and wiring.
 - [PCB Design](https://github.com/DriftingOtter/Project-Resonator/wiki/PCB-Design) – How to take your crossover circuit and build it into a proper PCB via KiCad that can be manufactured.
 - [Shell Design](https://github.com/DriftingOtter/Project-Resonator/wiki/Shell-Design) – Creating an ergonomic and acoustic-friendly shell.
-- [Shell Material & Manufacturing | WIP](#) – Resin casting, 3D printing, and other methods.
+- [Shell Material & Manufacturing](https://github.com/DriftingOtter/Project-Resonator/wiki/Shell-Material-and-Manufacturing) – Resin casting, 3D printing, and other business related sourcing methods.
 
 ## 🤝 Community & Contributions
 - [How to Contribute | WIP](#) – Share improvements or modifications.
