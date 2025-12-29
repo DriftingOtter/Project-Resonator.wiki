@@ -1,4 +1,4 @@
-# Shell Design | WIP
+# Shell Design
 
 ## Overview
 
@@ -118,7 +118,9 @@ The length of the tube determines *when* the sound reaches your ear.
 * **The Problem:** Different drivers react at different speeds. An Electrostatic (EST) driver is near-instant. A Dynamic Driver (DD) is heavy and "slow" (it has a delay before it starts moving).
 * **The Solution:** If you have a fast tweeter and a slow woofer, you can make the **tweeter's tube longer**. This physically delays the treble so it arrives at your eardrum at the exact same moment as the bass. This is called "Time Alignment" or "Phase Alignment."
 
-### 4. Helmholtz Resonators
+![Shell Design Finished Extrusion](https://raw.githubusercontent.com/DriftingOtter/Project-Resonator/refs/heads/main/wiki_assets/Screenshot%202025-12-28%20at%2010.54.20%E2%80%AFPM.png)
+
+### 4. Helmholtz Resonators (Optional)
 If you have a nasty treble peak you can't fix with the crossover, you can build a **Helmholtz Resonator** directly into the shell.
 * **What is it?** A dead-end side branch off the main sound tube.
 * **How it works:** It acts like blowing across the top of a bottle. It resonates at a specific frequency and *absorbs* energy at that frequency, creating a notch filter.
@@ -129,16 +131,14 @@ If you have a nasty treble peak you can't fix with the crossover, you can build 
     * $V$ = Volume of the cavity
     * $L$ = Length of the neck
 
-![Shell Design Finished Extrusion](https://raw.githubusercontent.com/DriftingOtter/Project-Resonator/refs/heads/main/wiki_assets/Screenshot%202025-12-28%20at%2010.54.20%E2%80%AFPM.png)
-
 ## Phase 7: The Connector Cavity (2-Pin/MMCX)
 
 The final piece of the puzzle is creating a home for your cable connector. Whether you are using a standard 0.78mm 2-Pin or an MMCX connector, the process is similar.
 
-1.  **Measure your Part:** Grab your calipers and measure the width, depth, and height of your specific female socket.
+1.  **Measure your Part:** Utilizing measuring calipers, or via your parts spec sheet find or measure the width, depth, and height of your specific female socket.
 2.  **Create the Cut:** Create a sketch on the flat top surface of the shell (where the cable exits). Draw a rectangle (for 2-pin) or circle (for MMCX) that matches your measurements.
 3.  **The Fit Strategy:** You have two options here:
-    * **Friction Fit:** Design the hole slightly smaller than the connector so it snaps in tight. This requires precise tuning of your printer settings.
+    * **Friction Fit:** Design the hole slightly smaller than the connector, which allows you to build a volume that wraps around the connector walls so that it can grip onto the connector itself, thus snapping into place tightly. 
     * **Resin Glue Fit (Recommended):** Design the hole slightly *larger* (loose fit). You then fill the gap with a little UV resin or epoxy when inserting the connector. I found this method much better for prototyping because it reduces the stress on the shell walls and creates a perfect, airtight seal once cured.
 
 ![Shell Design Connector Cutout](https://raw.githubusercontent.com/DriftingOtter/Project-Resonator/refs/heads/main/wiki_assets/Screenshot%202025-12-28%20at%2010.54.49%E2%80%AFPM.png)
@@ -164,7 +164,7 @@ These are some of the screenshots of what your overall shell design should look 
 
 ![Shell Design Lay Flat](https://raw.githubusercontent.com/DriftingOtter/Project-Resonator/refs/heads/main/wiki_assets/Screenshot%202025-12-28%20at%2010.58.24%E2%80%AFPM.png)
 
-## Citations & Further Viewing
+## Citations
 
 1.  "How To Design Custom In-Ear Monitors," YouTube, https://www.youtube.com/watch?v=y02BkH8inZA&list=PL4ahDGGN5zBFhmGqVUoBdOnjuF_9HXV5L&index=8 (accessed Dec. 28, 2025).
 2.  "Helmholtz resonance," Wikipedia, https://en.wikipedia.org/wiki/Helmholtz_resonance (accessed Dec. 28, 2025).
