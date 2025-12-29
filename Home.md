@@ -19,7 +19,7 @@ Learn about the different aspects of designing an IEM from start to finish.
 - [Crossover Design](https://github.com/DriftingOtter/Project-Resonator/wiki/Crossover-Design) – The high-level theory of what crossovers are and why they are necessary.
 - [Crossover Tuning](https://github.com/DriftingOtter/Project-Resonator/wiki/Crossover-Tuning) – The practical guide to designing filters, understanding components, and achieving a target sound signature.
 - [Component Picking](https://github.com/DriftingOtter/Project-Resonator/wiki/Component-Picking) – Selecting specific resistors, capacitors, and wiring.
-- [PCB Design | WIP ](#) – How to take your crossover circuit and build it into a proper PCB via KiCad that can be manufactured.
+- [PCB Design](https://github.com/DriftingOtter/Project-Resonator/wiki/PCB-Design) – How to take your crossover circuit and build it into a proper PCB via KiCad that can be manufactured.
 - [Shell Design | WIP](#) – Creating an ergonomic and acoustic-friendly shell.
 - [Shell Material & Manufacturing | WIP](#) – Resin casting, 3D printing, and other methods.
 
