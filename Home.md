@@ -10,7 +10,6 @@ This wiki will serves as a comprehensive guide for building your own custom in-e
 
 ## 📖 Getting Started
 If you're new to the project, start with these:
-- [Project Goals & Philosophy | WIP](#) – Understanding the purpose of Project Resonator.
 - [Required Tools & Software](https://github.com/DriftingOtter/Project-Resonator/wiki/Tools-&-Software) – Software and equipment needed for this project.
 
 ## 🔧 Design & Engineering
@@ -24,6 +23,6 @@ Learn about the different aspects of designing an IEM from start to finish.
 - [Shell Material & Manufacturing](https://github.com/DriftingOtter/Project-Resonator/wiki/Shell-Material-and-Manufacturing) – Resin casting, 3D printing, and other business related sourcing methods.
 
 ## 🤝 Community & Contributions
-- [How to Contribute | WIP](#) – Share improvements or modifications.
-- [Project Licensing & Usage | WIP](#) – Understanding the open-source nature of the project.
-- [FAQ & Troubleshooting | WIP](#) – Common questions and solutions.
+- [How to Contribute](https://github.com/DriftingOtter/Project-Resonator/wiki/Contribution) – Share improvements or modifications.
+- [Project Licensing & Usage](https://github.com/DriftingOtter/Project-Resonator/wiki/Project-Licensing-and-Usage) – Understanding the open-source nature of the project.
+- [FAQ & Troubleshooting](https://github.com/DriftingOtter/Project-Resonator/wiki/FAQ-Troubleshooting) – Common questions and solutions.
