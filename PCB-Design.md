@@ -18,7 +18,7 @@ The wiring logic for IEM crossovers is almost always a **parallel network**. Thi
 
 Grounding requires a specific strategy in the schematic. You must connect the negative side of every driver and every parallel component to a single **GND** symbol. This tells the software that all these points share a common return path. Even though they look like separate connections in the schematic view, this logic allows us to later connect them all automatically using a ground plane or shared traces.
 
-![Project Resonator Crossover Schematic](/Project-Resonator.wiki/local_assets/Screenshot%202025-12-28%20at%207.55.56%E2%80%AFPM.png)
+![Project Resonator Crossover Schematic](https://raw.githubusercontent.com/DriftingOtter/Project-Resonator/refs/heads/main/wiki_assets/Screenshot%202025-12-28%20at%207.55.56%E2%80%AFPM.png)
 
 ## Defining the Board Shape
 
